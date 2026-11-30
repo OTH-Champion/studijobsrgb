@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-26T13:19+00:00",
+ "aktualisiert": "2026-11-30T15:36+00:00",
  "bewertung": "regeln",
  "firmen": [
   {
@@ -24,7 +24,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 0
+   "stellen": 1
   },
   {
    "name": "Krones",
@@ -72,7 +72,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 10
+   "stellen": 5
   },
   {
    "name": "Continental",
@@ -88,7 +88,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 22
+   "stellen": 20
   },
   {
    "name": "ams OSRAM",
@@ -236,6 +236,32 @@
   }
  ],
  "stellen": [
+  {
+   "titel": "Werkstudent (w/m/d) Kommunikation",
+   "firma": "Siemens",
+   "art": "Werkstudent",
+   "standort": "Regensburg",
+   "arbeitsmodell": "Hybrid",
+   "fachbereich": "Marketing & Kommunikation",
+   "start": "k. A.",
+   "umfang": "15–20 Std./Woche",
+   "veroeffentlicht": "2026-11-30",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530594"
+  },
+  {
+   "titel": "Praktikant (m/w/d)* IT Business Applications for HR",
+   "firma": "Krones",
+   "art": "Praktikum",
+   "standort": "Neutraubling",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Personal (HR)",
+   "start": "k. A.",
+   "umfang": "Vollzeit",
+   "veroeffentlicht": "2026-11-30",
+   "datum_geschaetzt": false,
+   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72312"
+  },
   {
    "titel": "Werkstudent Wärmeprojekte & Erneuerbare Energien (m/w/d)",
    "firma": "Bayernwerk",
@@ -484,19 +510,6 @@
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82110H-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-digitalprojekte"
   },
   {
-   "titel": "Praktikant im Bereich Product Management für Digital Customer Experience (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Vertrieb & Kundenmanagement",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-10-27",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/12172-praktikant-im-bereich-product-management-fuer-digital-customer-experience-m-w-d/job.html"
-  },
-  {
    "titel": "Pflichtpraktikum - Supplier Management / Lieferanten Management / SCM",
    "firma": "Aumovio",
    "art": "Praktikum",
@@ -718,19 +731,6 @@
    "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=627"
   },
   {
-   "titel": "Praktikant im Bereich Business Development – Service Solutions (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Business Development & Strategie",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-10-05",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/12060-praktikant-im-bereich-business-development-service-solutions-m-w-d/job.html"
-  },
-  {
    "titel": "Werkstudent (m/w/d)* Berichterstellung und Datenanalyse in Power BI",
    "firma": "Krones",
    "art": "Werkstudent",
@@ -781,19 +781,6 @@
    "veroeffentlicht": "2026-09-30",
    "datum_geschaetzt": false,
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12563M-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-innovationsmanagement"
-  },
-  {
-   "titel": "Praktikum - Automotive Communication & Public Affairs",
-   "firma": "Aumovio",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Marketing & Kommunikation",
-   "start": "März 2027",
-   "umfang": "6 Monate",
-   "veroeffentlicht": "2026-09-29",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12556Y-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-automotive-communication-public-affairs"
   },
   {
    "titel": "Werkstudent (m/w/d)* Projektplanung Operations Planning - Product Planning",
@@ -874,19 +861,6 @@
    "link": "https://career.reinhausen.com/11977-praktikant-im-bereich-digitale-kanaele-corporate-website-m-w-d/job.html"
   },
   {
-   "titel": "Praktikant im Bereich Employer Branding (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Marketing & Kommunikation",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-09-24",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/11995-praktikant-im-bereich-employer-branding-m-w-d/job.html"
-  },
-  {
    "titel": "Praktikum - HR Talent Acquisition",
    "firma": "Aumovio",
    "art": "Praktikum",
@@ -898,32 +872,6 @@
    "veroeffentlicht": "2026-09-24",
    "datum_geschaetzt": false,
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12352D-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-hr-talent-acquisition"
-  },
-  {
-   "titel": "Praktikant im Bereich Studentenrecruiting und -betreuung (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Personal (HR)",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-09-23",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/11947-praktikant-im-bereich-studentenrecruiting-und-betreuung-m-w-d/job.html"
-  },
-  {
-   "titel": "Praktikant im Bereich Social Media (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Marketing & Kommunikation",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-09-23",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/11953-praktikant-im-bereich-social-media-m-w-d/job.html"
   },
   {
    "titel": "Praktikum - Controlling",
@@ -950,19 +898,6 @@
    "veroeffentlicht": "2026-09-22",
    "datum_geschaetzt": false,
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12356J-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-business-development-und-marketing"
-  },
-  {
-   "titel": "Praktikum - Betriebliches Gesundheitsmanagement",
-   "firma": "Aumovio",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Personal (HR)",
-   "start": "März 2027",
-   "umfang": "6 Monate",
-   "veroeffentlicht": "2026-09-22",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12357F-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-betriebliches-gesundheitsmanagement-"
   },
   {
    "titel": "Internship - Global Travel and Project Management - REF4314U",
@@ -1145,19 +1080,6 @@
    "veroeffentlicht": "2026-09-02",
    "datum_geschaetzt": false,
    "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=71648"
-  },
-  {
-   "titel": "Werkstudent (m/w/d)* IT Projektunterstützung",
-   "firma": "Krones",
-   "art": "Werkstudent",
-   "standort": "Neutraubling",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Projektmanagement",
-   "start": "k. A.",
-   "umfang": "Teilzeit",
-   "veroeffentlicht": "2026-09-02",
-   "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=71792"
   },
   {
    "titel": "Werkstudent (m/w/d)* Speditionslogistik – Excel-Tools",
