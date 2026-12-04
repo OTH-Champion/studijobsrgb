@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T15:36+00:00",
+ "aktualisiert": "2026-12-04T04:57+00:00",
  "bewertung": "regeln",
  "firmen": [
   {
@@ -8,7 +8,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 2
+   "stellen": 1
   },
   {
    "name": "Schaeffler",
@@ -24,7 +24,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 1
+   "stellen": 0
   },
   {
    "name": "Krones",
@@ -32,7 +32,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 66
+   "stellen": 64
   },
   {
    "name": "Deutsche Telekom",
@@ -72,7 +72,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 5
+   "stellen": 4
   },
   {
    "name": "Continental",
@@ -88,7 +88,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 20
+   "stellen": 21
   },
   {
    "name": "ams OSRAM",
@@ -176,7 +176,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 1
+   "stellen": 2
   },
   {
    "name": "AOK Regensburg",
@@ -237,17 +237,56 @@
  ],
  "stellen": [
   {
-   "titel": "Werkstudent (w/m/d) Kommunikation",
-   "firma": "Siemens",
+   "titel": "Werkstudent (m/w/d)* HR Learning, Leadership & Change – Schwerpunkt Trainingsmanagement",
+   "firma": "Krones",
+   "art": "Werkstudent",
+   "standort": "Neutraubling",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Personal (HR)",
+   "start": "k. A.",
+   "umfang": "Teilzeit",
+   "veroeffentlicht": "2026-12-03",
+   "datum_geschaetzt": false,
+   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72324"
+  },
+  {
+   "titel": "Praktikum - Sales",
+   "firma": "Aumovio",
+   "art": "Praktikum",
+   "standort": "Regensburg",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Vertrieb & Kundenmanagement",
+   "start": "Februar 2027",
+   "umfang": "6 Monate",
+   "veroeffentlicht": "2026-12-03",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82869V-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-sales"
+  },
+  {
+   "titel": "Praktikant /-in (m/w/d) im Bereich Personalmarketing (Sommersemester 2027) - Stellen-Nr. P11-03",
+   "firma": "Stadt Regensburg",
+   "art": "Praktikum",
+   "standort": "Regensburg",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Personal (HR)",
+   "start": "k. A.",
+   "umfang": "4 Monate",
+   "veroeffentlicht": "2026-12-03",
+   "datum_geschaetzt": false,
+   "link": "https://karriere.regensburg.de/11190-praktikant-in-m-w-d-im-bereich-personalmarketing-sommersemester-2027/job.html"
+  },
+  {
+   "titel": "Working Student / Intern for Process Management & Agile Methods in our Power Electronics department (m/f/d)",
+   "firma": "Maschinenfabrik Reinhausen",
    "art": "Werkstudent",
    "standort": "Regensburg",
-   "arbeitsmodell": "Hybrid",
-   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Digitalisierung, Daten & KI",
    "start": "k. A.",
-   "umfang": "15–20 Std./Woche",
-   "veroeffentlicht": "2026-11-30",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530594"
+   "umfang": "k. A.",
+   "veroeffentlicht": "2026-12-01",
+   "datum_geschaetzt": false,
+   "link": "https://career.reinhausen.com/12257-working-student-intern-for-process-management-agile-methods-in-our-power-electronics-department-m-f-d/job.html"
   },
   {
    "titel": "Praktikant (m/w/d)* IT Business Applications for HR",
@@ -302,19 +341,6 @@
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82645M-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-advanced-purchasing"
   },
   {
-   "titel": "Werkstudent (m/w/d)* Texterstellung und Storytelling - Unternehmenskommunikation",
-   "firma": "Krones",
-   "art": "Werkstudent",
-   "standort": "Neutraubling",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Marketing & Kommunikation",
-   "start": "März 2027",
-   "umfang": "15–20 Std./Woche",
-   "veroeffentlicht": "2026-11-19",
-   "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=1735"
-  },
-  {
    "titel": "Pflichtpraktikum Marketing and Communications (all genders)",
    "firma": "Krones",
    "art": "Praktikum",
@@ -367,19 +393,6 @@
    "link": "https://career.reinhausen.com/12219-praktikant-fuer-digitale-loesungen-ms-power-plattform-m-w-d/job.html"
   },
   {
-   "titel": "Werkstudent - Corporate Accounting Data Automation and Business Intelligence (w/m/div)",
-   "firma": "Infineon",
-   "art": "Werkstudent",
-   "standort": "Regensburg",
-   "arbeitsmodell": "Hybrid",
-   "fachbereich": "Finanzen & Controlling",
-   "start": "k. A.",
-   "umfang": "20 Std./Woche",
-   "veroeffentlicht": "2026-11-10",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.infineon.com/careers/job/563808972328309"
-  },
-  {
    "titel": "Werkstudierende - Product Development & AI (all genders)",
    "firma": "Krones",
    "art": "Werkstudent",
@@ -406,19 +419,6 @@
    "link": "https://career.keyence.de/job/Bundesweit-Junior-VertriebsmitarbeiterIn-im-Au%C3%9Fendienst-Trainee-Vertrieb-%28mwd%29/578163201"
   },
   {
-   "titel": "KIC Krones - Werkstudent (m/w/d)* Procurement / Einkauf",
-   "firma": "Krones",
-   "art": "Werkstudent",
-   "standort": "Neutraubling",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Einkauf & Supply Chain",
-   "start": "k. A.",
-   "umfang": "Teilzeit",
-   "veroeffentlicht": "2026-11-05",
-   "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72263"
-  },
-  {
    "titel": "Praktikant (m/w/d)* Project Controlling",
    "firma": "Krones",
    "art": "Praktikum",
@@ -443,19 +443,6 @@
    "veroeffentlicht": "2026-11-03",
    "datum_geschaetzt": false,
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82183L-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-employee-communication-events-"
-  },
-  {
-   "titel": "Werkstudent (m/w/d)* Global Project Management & Training",
-   "firma": "Krones",
-   "art": "Werkstudent",
-   "standort": "Neutraubling",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Projektmanagement",
-   "start": "k. A.",
-   "umfang": "Teilzeit",
-   "veroeffentlicht": "2026-11-03",
-   "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72258"
   },
   {
    "titel": "Internship - Project Management for HR Digital Transformation Program (d/f/m)",
@@ -822,19 +809,6 @@
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12517R-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-operative-und-strategische-hr-prozesse"
   },
   {
-   "titel": "Praktikant im Bereich Business Development - Components (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Business Development & Strategie",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-09-24",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/11966-praktikant-im-bereich-business-development-components-m-w-d/job.html"
-  },
-  {
    "titel": "Praktikant im Bereich Einkauf (m/w/d)",
    "firma": "Maschinenfabrik Reinhausen",
    "art": "Praktikum",
@@ -846,19 +820,6 @@
    "veroeffentlicht": "2026-09-24",
    "datum_geschaetzt": false,
    "link": "https://career.reinhausen.com/11974-praktikant-im-bereich-einkauf-m-w-d/job.html"
-  },
-  {
-   "titel": "Praktikant im Bereich Digitale Kanäle - Corporate Website (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-09-24",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/11977-praktikant-im-bereich-digitale-kanaele-corporate-website-m-w-d/job.html"
   },
   {
    "titel": "Praktikum - HR Talent Acquisition",
