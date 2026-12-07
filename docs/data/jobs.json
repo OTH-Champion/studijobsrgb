@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04T04:57+00:00",
+ "aktualisiert": "2026-12-07T15:33+00:00",
  "bewertung": "regeln",
  "firmen": [
   {
@@ -8,7 +8,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 1
+   "stellen": 0
   },
   {
    "name": "Schaeffler",
@@ -88,7 +88,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 21
+   "stellen": 20
   },
   {
    "name": "ams OSRAM",
@@ -208,7 +208,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 8
+   "stellen": 7
   },
   {
    "name": "Zippel",
@@ -237,17 +237,17 @@
  ],
  "stellen": [
   {
-   "titel": "Werkstudent (m/w/d)* HR Learning, Leadership & Change – Schwerpunkt Trainingsmanagement",
+   "titel": "Praktikant (m/w/d)* Projektmanagement Internationalisierung",
    "firma": "Krones",
-   "art": "Werkstudent",
+   "art": "Praktikum",
    "standort": "Neutraubling",
    "arbeitsmodell": "k. A.",
-   "fachbereich": "Personal (HR)",
+   "fachbereich": "Projektmanagement",
    "start": "k. A.",
-   "umfang": "Teilzeit",
-   "veroeffentlicht": "2026-12-03",
+   "umfang": "Vollzeit",
+   "veroeffentlicht": "2026-12-07",
    "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72324"
+   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=70094"
   },
   {
    "titel": "Praktikum - Sales",
@@ -274,6 +274,19 @@
    "veroeffentlicht": "2026-12-03",
    "datum_geschaetzt": false,
    "link": "https://karriere.regensburg.de/11190-praktikant-in-m-w-d-im-bereich-personalmarketing-sommersemester-2027/job.html"
+  },
+  {
+   "titel": "Werkstudent (m/w/d)* HR Learning, Leadership & Change – Schwerpunkt Trainingsmanagement",
+   "firma": "Krones",
+   "art": "Werkstudent",
+   "standort": "Neutraubling",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Personal (HR)",
+   "start": "k. A.",
+   "umfang": "Teilzeit",
+   "veroeffentlicht": "2026-12-03",
+   "datum_geschaetzt": false,
+   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72324"
   },
   {
    "titel": "Working Student / Intern for Process Management & Agile Methods in our Power Electronics department (m/f/d)",
@@ -352,19 +365,6 @@
    "veroeffentlicht": "2026-11-19",
    "datum_geschaetzt": false,
    "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72295"
-  },
-  {
-   "titel": "Werkstudent - Project Office and Digitalization (w/m/div)",
-   "firma": "Infineon",
-   "art": "Werkstudent",
-   "standort": "Regensburg",
-   "arbeitsmodell": "Hybrid",
-   "fachbereich": "Projektmanagement",
-   "start": "k. A.",
-   "umfang": "20 Std./Woche",
-   "veroeffentlicht": "2026-11-16",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.infineon.com/careers/job/563808972375274"
   },
   {
    "titel": "(Junior) Baufinanzierungsberater (m/w/d)",
@@ -495,19 +495,6 @@
    "veroeffentlicht": "2026-10-28",
    "datum_geschaetzt": false,
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82110H-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-digitalprojekte"
-  },
-  {
-   "titel": "Pflichtpraktikum - Supplier Management / Lieferanten Management / SCM",
-   "firma": "Aumovio",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Einkauf & Supply Chain",
-   "start": "März 2027",
-   "umfang": "6 Monate",
-   "veroeffentlicht": "2026-10-26",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12519Y-p-3cdae6c979ba52c5ae3aef6959c6fd2b/pflichtpraktikum-supplier-management-lieferanten-management-scm"
   },
   {
    "titel": "Praktikum - Sales",
@@ -716,19 +703,6 @@
    "veroeffentlicht": "2026-10-14",
    "datum_geschaetzt": false,
    "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=627"
-  },
-  {
-   "titel": "Werkstudent (m/w/d)* Berichterstellung und Datenanalyse in Power BI",
-   "firma": "Krones",
-   "art": "Werkstudent",
-   "standort": "Neutraubling",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "start": "k. A.",
-   "umfang": "Teilzeit",
-   "veroeffentlicht": "2026-10-02",
-   "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72150"
   },
   {
    "titel": "Praktikant (m/w/d)* HR Internationales Visa- und Immigrationmanagement",
@@ -1483,19 +1457,6 @@
    "veroeffentlicht": "2026-08-19",
    "datum_geschaetzt": false,
    "link": "https://jobs.bsh-group.de/45311-praktikant-in-ki-gest-analyse-von-app-store-feedback-m-w-d/de/job.html"
-  },
-  {
-   "titel": "Praktikant / Werkstudent (w/m/d) Audit Technology - Digital Audit Innovation",
-   "firma": "KPMG",
-   "art": "Werkstudent",
-   "standort": "Regensburg",
-   "arbeitsmodell": "Hybrid",
-   "fachbereich": "Finanzen & Controlling",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-08-06",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.kpmg.de/job-invite/12916/?locale=de_DE"
   },
   {
    "titel": "Praktikum im Kulturamt – Bereich Event- und Projektmanagement, Konzept- und Öffentlichkeitsarbeit - Stellen-Nr. P41-03",
