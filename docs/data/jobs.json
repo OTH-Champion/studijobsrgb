@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T15:33+00:00",
+ "aktualisiert": "2026-12-10T19:05+00:00",
  "bewertung": "regeln",
  "firmen": [
   {
@@ -13,8 +13,8 @@
   {
    "name": "Schaeffler",
    "career_url": "https://jobs.schaeffler.com/default/?locale=de_DE",
-   "ok": true,
-   "note": "",
+   "ok": false,
+   "note": "Keine Stellen gefunden (Seite evtl. geändert)",
    "aktiv": true,
    "stellen": 1
   },
@@ -32,7 +32,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 64
+   "stellen": 63
   },
   {
    "name": "Deutsche Telekom",
@@ -56,7 +56,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 1
+   "stellen": 2
   },
   {
    "name": "Bayernwerk",
@@ -64,7 +64,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 1
+   "stellen": 0
   },
   {
    "name": "Maschinenfabrik Reinhausen",
@@ -72,7 +72,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 4
+   "stellen": 2
   },
   {
    "name": "Continental",
@@ -237,6 +237,19 @@
  ],
  "stellen": [
   {
+   "titel": "Intern AI Cost Modeling Purchasing Electronics (m/f/d)",
+   "firma": "BSH Hausgeräte",
+   "art": "Praktikum",
+   "standort": "Regensburg",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Einkauf & Supply Chain",
+   "start": "k. A.",
+   "umfang": "35 Std./Woche",
+   "veroeffentlicht": "2026-12-10",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.bsh-group.de/46397-intern-ai-cost-modeling-purchasing-electronics-m-f-d/de/job.html"
+  },
+  {
    "titel": "Praktikant (m/w/d)* Projektmanagement Internationalisierung",
    "firma": "Krones",
    "art": "Praktikum",
@@ -315,19 +328,6 @@
    "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72312"
   },
   {
-   "titel": "Werkstudent Wärmeprojekte & Erneuerbare Energien (m/w/d)",
-   "firma": "Bayernwerk",
-   "art": "Werkstudent",
-   "standort": "Regensburg",
-   "arbeitsmodell": "Hybrid",
-   "fachbereich": "Projektmanagement",
-   "start": "ab sofort",
-   "umfang": "15–20 Std./Woche",
-   "veroeffentlicht": "2026-11-24",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.bayernwerk.de/de/job/Werkstudent-Waermeprojekte-Erneuerbare-Energien-m_w_d-Regensburg/1052"
-  },
-  {
    "titel": "Praktikant Innovation & Digitalisierung Gesamtfahrzeugqualität (w/m/x)",
    "firma": "BMW Group",
    "art": "Praktikum",
@@ -378,32 +378,6 @@
    "veroeffentlicht": "2026-11-16",
    "datum_geschaetzt": false,
    "link": "https://www.sparkasse.de/jobboerse/sparkasse-regensburg/junior-baufinanzierungsberater-m-w-d-sparkasse-regensburg-239127.html"
-  },
-  {
-   "titel": "Praktikant für digitale Lösungen (MS Power-Plattform) (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-11-13",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/12219-praktikant-fuer-digitale-loesungen-ms-power-plattform-m-w-d/job.html"
-  },
-  {
-   "titel": "Werkstudierende - Product Development & AI (all genders)",
-   "firma": "Krones",
-   "art": "Werkstudent",
-   "standort": "Regensburg",
-   "arbeitsmodell": "Hybrid",
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "start": "k. A.",
-   "umfang": "Teilzeit",
-   "veroeffentlicht": "2026-11-10",
-   "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72274"
   },
   {
    "titel": "Junior VertriebsmitarbeiterIn im Außendienst / Trainee Vertrieb (m/w/d)",
@@ -781,19 +755,6 @@
    "veroeffentlicht": "2026-09-28",
    "datum_geschaetzt": false,
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12517R-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-operative-und-strategische-hr-prozesse"
-  },
-  {
-   "titel": "Praktikant im Bereich Einkauf (m/w/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Einkauf & Supply Chain",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-09-24",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/11974-praktikant-im-bereich-einkauf-m-w-d/job.html"
   },
   {
    "titel": "Praktikum - HR Talent Acquisition",
