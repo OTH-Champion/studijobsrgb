@@ -2,11 +2,12 @@ Firmen: Infineon, Schaeffler, Siemens, Krones, Deutsche Telekom, BMW Group, BSH 
 Bewertung: Stichwort-Regeln
 
 == Infineon ==
-    [page] https://jobs.infineon.com/careers?location=Regensburg&sort_by=timestamp&start=10 -> 13 neu
-    [page] https://jobs.infineon.com/careers?location=Regensburg&sort_by=timestamp&start=20 -> 0 neu
-  33 Stellen-Links gefunden
+    [page] https://jobs.infineon.com/careers?location=Regensburg&sort_by=timestamp&start=10 -> 20 neu
+    [page] https://jobs.infineon.com/careers?location=Regensburg&sort_by=timestamp&start=20 -> 10 neu
+    [page] https://jobs.infineon.com/careers?location=Regensburg&sort_by=timestamp&start=30 -> 0 neu
+  49 Stellen-Links gefunden
   14 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
-  6 nach Ortsfilter (Liste)
+  9 nach Ortsfilter (Liste)
 
 == Schaeffler ==
     [extra] https://jobs.schaeffler.com/search/?q=&locationsearch=Regensburg&locale=en_US -> 0 neu
@@ -19,13 +20,13 @@ Bewertung: Stichwort-Regeln
 == Siemens ==
     [page] https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Regensburg?jobRecordsPerPage=50&job -> 0 neu
   6 Stellen-Links gefunden
-  3 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
-  3 nach Ortsfilter (Liste)
+  2 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  2 nach Ortsfilter (Liste)
 
 == Krones ==
-  234 Stellen-Links gefunden
-  160 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
-  160 nach Ortsfilter (Liste)
+  229 Stellen-Links gefunden
+  157 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  157 nach Ortsfilter (Liste)
 
 == Deutsche Telekom ==
   10 Stellen-Links gefunden
@@ -38,57 +39,57 @@ Bewertung: Stichwort-Regeln
     [extra] https://jobs.bmwgroup.com/search/?q=Praktikant&locationsearch=Regensburg&locale=de_DE -> 0 neu
     [extra] https://jobs.bmwgroup.com/search/?q=Werkstudent&locationsearch=Regensburg&locale=de_DE -> 0 neu
     [page] https://jobs.bmwgroup.com/search/?q=&locationsearch=Regensburg&locale=de_DE&startrow=10 -> 0 neu
-  16 Stellen-Links gefunden
+  10 Stellen-Links gefunden
   1 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   1 nach Ortsfilter (Liste)
 
 == BSH Hausgeräte ==
-    [page] https://jobs.bsh-group.de/index?persist_lang=de&page=2 -> 21 neu
+    [page] https://jobs.bsh-group.de/index?persist_lang=de&page=2 -> 26 neu
     [page] https://jobs.bsh-group.de/index?persist_lang=de&page=3 -> 0 neu
-  51 Stellen-Links gefunden
-  14 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  56 Stellen-Links gefunden
+  19 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   2 nach Ortsfilter (Liste)
 
 == Bayernwerk ==
-  35 Stellen-Links gefunden
+  34 Stellen-Links gefunden
   0 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   0 nach Ortsfilter (Liste)
 
 == Maschinenfabrik Reinhausen ==
-  101 Stellen-Links gefunden
-  26 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  105 Stellen-Links gefunden
+  27 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   21 nach Ortsfilter (Liste)
 
 == Continental ==
     [follow] _conjobs_toc%5BcurrentPage%5D=2&cHash=57abc1183b225b89b65b2ee4f3509b27 -> 200 neu
-    [follow] _conjobs_toc%5BcurrentPage%5D=3&cHash=6a0bb833685dfc89b5ffe80d2bf6a916 -> 133 neu
+    [follow] _conjobs_toc%5BcurrentPage%5D=3&cHash=6a0bb833685dfc89b5ffe80d2bf6a916 -> 130 neu
     [follow] conjobs_toc%5BcurrentPage%5D=2&cHash=57abc1183b225b89b65b2ee4f3509b27# -> 0 neu
     [follow] _conjobs_toc%5BcurrentPage%5D=1&cHash=7b7cc65a27b86d8735c139bec447ea80 -> 0 neu
     [follow] conjobs_toc%5BcurrentPage%5D=3&cHash=6a0bb833685dfc89b5ffe80d2bf6a916# -> 0 neu
     [follow] conjobs_toc%5BcurrentPage%5D=1&cHash=7b7cc65a27b86d8735c139bec447ea80# -> 0 neu
-  533 Stellen-Links gefunden
-  35 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
-  35 nach Ortsfilter (Liste)
+  530 Stellen-Links gefunden
+  37 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  37 nach Ortsfilter (Liste)
 
 == Aumovio ==
     [follow] _conjobs_toc%5BcurrentPage%5D=2&cHash=6e61a188632327233282afe1437135f4 -> 200 neu
-    [follow] _conjobs_toc%5BcurrentPage%5D=3&cHash=853b5eb01020ebcaaf2c238736132a12 -> 95 neu
+    [follow] _conjobs_toc%5BcurrentPage%5D=3&cHash=853b5eb01020ebcaaf2c238736132a12 -> 97 neu
     [follow] conjobs_toc%5BcurrentPage%5D=2&cHash=6e61a188632327233282afe1437135f4# -> 0 neu
-    [follow] _conjobs_toc%5BcurrentPage%5D=1&cHash=0db719482b6906a8b1f3e8f718d748db -> 1 neu
+    [follow] _conjobs_toc%5BcurrentPage%5D=1&cHash=0db719482b6906a8b1f3e8f718d748db -> 0 neu
     [follow] conjobs_toc%5BcurrentPage%5D=3&cHash=853b5eb01020ebcaaf2c238736132a12# -> 0 neu
     [follow] conjobs_toc%5BcurrentPage%5D=1&cHash=0db719482b6906a8b1f3e8f718d748db# -> 0 neu
-  496 Stellen-Links gefunden
-  113 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
-  113 nach Ortsfilter (Liste)
+  497 Stellen-Links gefunden
+  111 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  111 nach Ortsfilter (Liste)
 
 == ams OSRAM ==
-  305 Stellen-Links gefunden
+  311 Stellen-Links gefunden
   14 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
-  1 nach Ortsfilter (Liste)
+  0 nach Ortsfilter (Liste)
 
 == Gerresheimer ==
   10 Stellen-Links gefunden
-  4 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  2 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   0 nach Ortsfilter (Liste)
 
 == Dallmeier ==
@@ -102,23 +103,23 @@ Bewertung: Stichwort-Regeln
   0 nach Ortsfilter (Liste)
 
 == REWAG ==
-  25 Stellen-Links gefunden
-  1 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  26 Stellen-Links gefunden
+  0 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   0 nach Ortsfilter (Liste)
 
 == das Stadtwerk Regensburg ==
-  7 Stellen-Links gefunden
+  8 Stellen-Links gefunden
   0 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   0 nach Ortsfilter (Liste)
 
 == Sparkasse Regensburg ==
   10 Stellen-Links gefunden
-  2 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
-  2 nach Ortsfilter (Liste)
+  1 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  1 nach Ortsfilter (Liste)
 
 == Götz Management ==
-  84 Stellen-Links gefunden
-  3 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  9 Stellen-Links gefunden
+  1 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   0 nach Ortsfilter (Liste)
 
 == DV Immobilien ==
@@ -127,17 +128,17 @@ Bewertung: Stichwort-Regeln
   0 nach Ortsfilter (Liste)
 
 == Mittelbayerische ==
-  27 Stellen-Links gefunden
+  25 Stellen-Links gefunden
   0 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   0 nach Ortsfilter (Liste)
 
 == Stadt Regensburg ==
-  38 Stellen-Links gefunden
+  37 Stellen-Links gefunden
   3 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   3 nach Ortsfilter (Liste)
 
 == AOK Regensburg ==
-  200 Stellen-Links gefunden
+  202 Stellen-Links gefunden
   9 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   0 nach Ortsfilter (Liste)
 
@@ -147,49 +148,49 @@ Bewertung: Stichwort-Regeln
   0 nach Ortsfilter (Liste)
 
 == Keyence ==
-  7 Stellen-Links gefunden
+  6 Stellen-Links gefunden
   4 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   4 nach Ortsfilter (Liste)
 
 == KPMG ==
     [extra] https://jobs.kpmg.de/?currentPage=1&pageSize=10&filter2=Absolventen -> 0 neu
-  346 Stellen-Links gefunden
-  134 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
+  344 Stellen-Links gefunden
+  132 davon Praktikum/Werkstudent/Junior/Trainee (Titel)
   11 nach Ortsfilter (Liste)
 
 7 neue Stellen werden bewertet …
-  – Infineon: Werkstudent - Wafertest Entwicklung (w/m/div) (Stichwort-Regel)
-  – Infineon: Werkstudent - Wafertest Entwicklung (w/m/div) (Stichwort-Regel)
-  – Siemens: Pflichtpraktikum in der Fertigung Sommersemester 2027 (Stichwort-Regel)
-  – Krones: Werkstudent (m/w/d)* Informationsmanagement im Bereich Produktion (Stichwort-Regel)
-  – Krones: Werkstudent (m/w/d)* Softwareentwicklung (Stichwort-Regel)
-  + BSH Hausgeräte: Intern AI Cost Modeling Purchasing Electronics (m/f/d) [Praktikum, Einkauf & Supply Chain]
-  – Aumovio: Praktikum – Energiemanagement (Stichwort-Regel)
+  + Infineon: Praktikum - AI Applications for Engineering Project Management (w/m/div) [Praktikum, Projektmanagement]
+  – Infineon: Werkstudent - Support Operations (w/m/div) (Stichwort-Regel)
+  + Infineon: Working Student - Contract Concepts and Processes (f/m/div) [Werkstudent, Recht & Compliance]
+  + Krones: Werkstudierende - Project Management Office (all genders) [Werkstudent, Projektmanagement]
+  + Aumovio: Praktikum - HR (International HR, Arbeitsrecht & Personalmanagement) [Praktikum, Personal (HR)]
+  + Aumovio: Praktikum - Supply Chain Management [Praktikum, Einkauf & Supply Chain]
+  + Aumovio: Praktikum - Vertrieb Automotive Truck [Praktikum, Vertrieb & Kundenmanagement]
 
 Fertig: 100 Stellen online.
-  OK  Infineon: 33 Links, 21s 
-  ERR Schaeffler: 0 Links, 16s Keine Stellen gefunden (Seite evtl. geändert)
-  OK  Siemens: 6 Links, 19s 
-  OK  Krones: 234 Links, 53s 
+  OK  Infineon: 49 Links, 25s 
+  ERR Schaeffler: 0 Links, 98s Keine Stellen gefunden (Seite evtl. geändert)
+  OK  Siemens: 6 Links, 15s 
+  OK  Krones: 229 Links, 49s 
   OK  Deutsche Telekom: 10 Links, 9s 
-  OK  BMW Group: 16 Links, 21s 
-  OK  BSH Hausgeräte: 51 Links, 14s 
-  OK  Bayernwerk: 35 Links, 29s 
-  OK  Maschinenfabrik Reinhausen: 101 Links, 7s 
-  OK  Continental: 533 Links, 37s 
-  OK  Aumovio: 496 Links, 28s 
-  OK  ams OSRAM: 305 Links, 64s 
-  OK  Gerresheimer: 10 Links, 7s 
-  OK  Dallmeier: 15 Links, 36s 
-  ERR TELIS FINANZ: 0 Links, 6s Keine Stellen gefunden (Seite evtl. geändert)
-  OK  REWAG: 25 Links, 6s 
-  OK  das Stadtwerk Regensburg: 7 Links, 9s 
+  OK  BMW Group: 10 Links, 61s 
+  OK  BSH Hausgeräte: 56 Links, 12s 
+  OK  Bayernwerk: 34 Links, 29s 
+  OK  Maschinenfabrik Reinhausen: 105 Links, 8s 
+  OK  Continental: 530 Links, 37s 
+  OK  Aumovio: 497 Links, 29s 
+  OK  ams OSRAM: 311 Links, 64s 
+  OK  Gerresheimer: 10 Links, 6s 
+  OK  Dallmeier: 15 Links, 23s 
+  ERR TELIS FINANZ: 0 Links, 7s Keine Stellen gefunden (Seite evtl. geändert)
+  OK  REWAG: 26 Links, 7s 
+  OK  das Stadtwerk Regensburg: 8 Links, 10s 
   OK  Sparkasse Regensburg: 10 Links, 11s 
-  OK  Götz Management: 84 Links, 14s 
-  OK  DV Immobilien: 2 Links, 8s 
-  OK  Mittelbayerische: 27 Links, 6s 
-  OK  Stadt Regensburg: 38 Links, 8s 
-  OK  AOK Regensburg: 200 Links, 10s 
+  OK  Götz Management: 9 Links, 9s 
+  OK  DV Immobilien: 2 Links, 9s 
+  OK  Mittelbayerische: 25 Links, 6s 
+  OK  Stadt Regensburg: 37 Links, 8s 
+  OK  AOK Regensburg: 202 Links, 11s 
   OK  Otto Lehmann: 8 Links, 5s 
-  OK  Keyence: 7 Links, 8s 
-  OK  KPMG: 346 Links, 12s 
+  OK  Keyence: 6 Links, 10s 
+  OK  KPMG: 344 Links, 58s 
