@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-14T21:05+00:00",
+ "aktualisiert": "2026-12-17T10:44+00:00",
  "bewertung": "regeln",
  "firmen": [
   {
@@ -13,10 +13,10 @@
   {
    "name": "Schaeffler",
    "career_url": "https://jobs.schaeffler.com/default/?locale=de_DE",
-   "ok": false,
-   "note": "Keine Stellen gefunden (Seite evtl. geändert)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
-   "stellen": 0
+   "stellen": 1
   },
   {
    "name": "Siemens",
@@ -32,7 +32,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 61
+   "stellen": 59
   },
   {
    "name": "Deutsche Telekom",
@@ -72,7 +72,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 2
+   "stellen": 1
   },
   {
    "name": "Continental",
@@ -88,7 +88,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 21
+   "stellen": 23
   },
   {
    "name": "ams OSRAM",
@@ -237,30 +237,69 @@
  ],
  "stellen": [
   {
-   "titel": "Praktikum - AI Applications for Engineering Project Management (w/m/div)",
-   "firma": "Infineon",
+   "titel": "Internship - Project Management for HR Digital Transformation Program (d/f/m)",
+   "firma": "Schaeffler",
+   "art": "Praktikum",
+   "standort": "Regensburg",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Personal (HR)",
+   "start": "k. A.",
+   "umfang": "k. A.",
+   "veroeffentlicht": "2026-12-17",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.schaeffler.com/job/Regensburg-Internship-Project-Management-for-HR-Digital-Transformation-Program-%28dfm%29-93055/1452156833"
+  },
+  {
+   "titel": "Internship - Digital Business Transformation (AI & Analytics)",
+   "firma": "Aumovio",
+   "art": "Praktikum",
+   "standort": "Regensburg",
+   "arbeitsmodell": "Hybrid",
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "start": "k. A.",
+   "umfang": "k. A.",
+   "veroeffentlicht": "2026-12-16",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF83044W-p-60458dfff6da809f15eec3bea278f46f/internship-digital-business-transformation-ai-analytics-"
+  },
+  {
+   "titel": "Praktikum - Automotive Communication & Public Affairs",
+   "firma": "Aumovio",
+   "art": "Praktikum",
+   "standort": "Regensburg",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Marketing & Kommunikation",
+   "start": "März 2027",
+   "umfang": "6 Monate",
+   "veroeffentlicht": "2026-12-16",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12556Y-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-automotive-communication-public-affairs"
+  },
+  {
+   "titel": "Pflichtpraktikum - Projekt- & Produktmanagement",
+   "firma": "Aumovio",
    "art": "Praktikum",
    "standort": "Regensburg",
    "arbeitsmodell": "Hybrid",
    "fachbereich": "Projektmanagement",
-   "start": "k. A.",
-   "umfang": "15–20 Std./Woche",
-   "veroeffentlicht": "2026-12-14",
+   "start": "ab sofort",
+   "umfang": "6 Monate",
+   "veroeffentlicht": "2026-12-15",
    "datum_geschaetzt": false,
-   "link": "https://jobs.infineon.com/careers/job/563808972537045"
+   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF83042U-p-60458dfff6da809f15eec3bea278f46f/pflichtpraktikum-projekt-produktmanagement"
   },
   {
-   "titel": "Werkstudierende - Project Management Office (all genders)",
-   "firma": "Krones",
-   "art": "Werkstudent",
+   "titel": "Pflichtpraktikum - Supplier Management / Lieferanten Management / SCM",
+   "firma": "Aumovio",
+   "art": "Praktikum",
    "standort": "Regensburg",
    "arbeitsmodell": "k. A.",
-   "fachbereich": "Projektmanagement",
-   "start": "k. A.",
-   "umfang": "Teilzeit",
-   "veroeffentlicht": "2026-12-14",
+   "fachbereich": "Einkauf & Supply Chain",
+   "start": "März 2027",
+   "umfang": "6 Monate",
+   "veroeffentlicht": "2026-12-15",
    "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72366"
+   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12519Y-p-3cdae6c979ba52c5ae3aef6959c6fd2b/pflichtpraktikum-supplier-management-lieferanten-management-scm"
   },
   {
    "titel": "Praktikum - HR (International HR, Arbeitsrecht & Personalmanagement)",
@@ -289,17 +328,30 @@
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF83024G-p-60458dfff6da809f15eec3bea278f46f/praktikum-vertrieb-automotive-truck"
   },
   {
-   "titel": "Working Student - Contract Concepts and Processes (f/m/div)",
+   "titel": "Praktikum - AI Applications for Engineering Project Management (w/m/div)",
    "firma": "Infineon",
-   "art": "Werkstudent",
+   "art": "Praktikum",
    "standort": "Regensburg",
    "arbeitsmodell": "Hybrid",
-   "fachbereich": "Recht & Compliance",
+   "fachbereich": "Projektmanagement",
    "start": "k. A.",
-   "umfang": "20 Std./Woche",
-   "veroeffentlicht": "2026-12-11",
+   "umfang": "15–20 Std./Woche",
+   "veroeffentlicht": "2026-12-14",
    "datum_geschaetzt": false,
-   "link": "https://jobs.infineon.com/careers/job/563808972480296"
+   "link": "https://jobs.infineon.com/careers/job/563808972537045"
+  },
+  {
+   "titel": "Werkstudierende - Project Management Office (all genders)",
+   "firma": "Krones",
+   "art": "Werkstudent",
+   "standort": "Regensburg",
+   "arbeitsmodell": "k. A.",
+   "fachbereich": "Projektmanagement",
+   "start": "k. A.",
+   "umfang": "Teilzeit",
+   "veroeffentlicht": "2026-12-14",
+   "datum_geschaetzt": false,
+   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72366"
   },
   {
    "titel": "Praktikum - Supply Chain Management",
@@ -313,6 +365,19 @@
    "veroeffentlicht": "2026-12-11",
    "datum_geschaetzt": false,
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12559C-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-supply-chain-management"
+  },
+  {
+   "titel": "Working Student - Contract Concepts and Processes (f/m/div)",
+   "firma": "Infineon",
+   "art": "Werkstudent",
+   "standort": "Regensburg",
+   "arbeitsmodell": "Hybrid",
+   "fachbereich": "Recht & Compliance",
+   "start": "k. A.",
+   "umfang": "20 Std./Woche",
+   "veroeffentlicht": "2026-12-11",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.infineon.com/careers/job/563808972480296"
   },
   {
    "titel": "Intern AI Cost Modeling Purchasing Electronics (m/f/d)",
@@ -380,19 +445,6 @@
    "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72324"
   },
   {
-   "titel": "Working Student / Intern for Process Management & Agile Methods in our Power Electronics department (m/f/d)",
-   "firma": "Maschinenfabrik Reinhausen",
-   "art": "Werkstudent",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "start": "k. A.",
-   "umfang": "k. A.",
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://career.reinhausen.com/12257-working-student-intern-for-process-management-agile-methods-in-our-power-electronics-department-m-f-d/job.html"
-  },
-  {
    "titel": "Praktikant (m/w/d)* IT Business Applications for HR",
    "firma": "Krones",
    "art": "Praktikum",
@@ -432,19 +484,6 @@
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82645M-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-advanced-purchasing"
   },
   {
-   "titel": "Pflichtpraktikum Marketing and Communications (all genders)",
-   "firma": "Krones",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "Hybrid",
-   "fachbereich": "Marketing & Kommunikation",
-   "start": "Februar 2027",
-   "umfang": "3 Monate",
-   "veroeffentlicht": "2026-11-19",
-   "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72295"
-  },
-  {
    "titel": "(Junior) Baufinanzierungsberater (m/w/d)",
    "firma": "Sparkasse Regensburg",
    "art": "Junior / Berufseinstieg",
@@ -482,19 +521,6 @@
    "veroeffentlicht": "2026-11-04",
    "datum_geschaetzt": false,
    "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=72262"
-  },
-  {
-   "titel": "Praktikum - Employee Communication & Events",
-   "firma": "Aumovio",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Marketing & Kommunikation",
-   "start": "März 2027",
-   "umfang": "6 Monate",
-   "veroeffentlicht": "2026-11-03",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82183L-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-employee-communication-events-"
   },
   {
    "titel": "Praktikum - Projektmanagement / Value Management (ReDTC)",
@@ -781,19 +807,6 @@
    "veroeffentlicht": "2026-09-24",
    "datum_geschaetzt": false,
    "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12352D-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-hr-talent-acquisition"
-  },
-  {
-   "titel": "Praktikum - Business Development und Marketing",
-   "firma": "Aumovio",
-   "art": "Praktikum",
-   "standort": "Regensburg",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Marketing & Kommunikation",
-   "start": "März 2027",
-   "umfang": "6 Monate",
-   "veroeffentlicht": "2026-09-22",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.aumovio.com/en/detail-page/job-detail/REF12356J-p-f42ca67bbab6dfe97a89a7af54d1788d/praktikum-business-development-und-marketing"
   },
   {
    "titel": "Internship - Global Travel and Project Management - REF4314U",
@@ -1262,19 +1275,6 @@
    "veroeffentlicht": "2026-09-01",
    "datum_geschaetzt": false,
    "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=635"
-  },
-  {
-   "titel": "Praktikant (m/w/d)* bei HR Operations",
-   "firma": "Krones",
-   "art": "Praktikum",
-   "standort": "Neutraubling",
-   "arbeitsmodell": "k. A.",
-   "fachbereich": "Personal (HR)",
-   "start": "Februar 2027",
-   "umfang": "Vollzeit",
-   "veroeffentlicht": "2026-09-01",
-   "datum_geschaetzt": false,
-   "link": "https://www.krones.com/de/karriere/stellenausschreibung/?job=639"
   },
   {
    "titel": "Praktikant (m/w/d)* Digitale Transformation und Projektmanagement",
